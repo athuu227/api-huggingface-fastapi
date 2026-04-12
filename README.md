@@ -53,4 +53,4 @@ py -m uvicorn app:app --reload
 ```
 
 ## 7. Video demo
-Link:
+Link: https://drive.google.com/file/d/1qe9fzLafDZ317YzO5ZbJI0WsHtULZ7HY/view?usp=drive_link
